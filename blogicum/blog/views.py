@@ -69,7 +69,6 @@ def post_detail(request, post_id, form=None):
     })
 
 
-@login_required
 def post_form(request, post_id=None):
     post = None
     if post_id is not None:
